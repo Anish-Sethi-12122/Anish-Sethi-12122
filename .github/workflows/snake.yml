@@ -10,6 +10,8 @@ on:
       - main
     paths:
       - ".github/workflows/snake.yml"
+      - "scripts/contribution_snake.py"
+      - "scripts/test_contribution_snake.py"
 
 permissions:
   contents: write
@@ -24,15 +26,23 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate light and dark contribution animations
-        uses: Platane/snk/svg-only@v3
+      - name: Check out routing engine
+        uses: actions/checkout@v4
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#0891b2&color_dots=#e2e8f0,#bfdbfe,#60a5fa,#2563eb,#1e3a8a
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#67e8f9&color_dots=#161b22,#172554,#1e40af,#2563eb,#60a5fa
+          persist-credentials: false
 
-      - name: Publish SVGs to the dedicated output branch
+      - name: Test collision safety, route scoring, and SVG rendering
+        run: python3 -m unittest discover -s scripts -p 'test_contribution_snake.py' -v
+
+      - name: Generate and compare contribution routes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          python3 scripts/contribution_snake.py --username "$OWNER" --repository "$REPOSITORY" --out dist
+
+      - name: Publish all previews and the adaptive animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: contribution-snake
