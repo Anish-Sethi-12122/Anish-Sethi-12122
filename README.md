@@ -270,12 +270,16 @@ No giant dashboard. No 17 charts. No spreadsheet disguised as an app. Just:
 ### 🐍 Just a little snake eating my contributions.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anish-Sethi-12122/Anish-Sethi-12122/contribution-snake/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anish-Sethi-12122/Anish-Sethi-12122/contribution-snake/github-contribution-grid-snake.svg">
-  <img alt="Animated snake eating my GitHub contribution cells" src="https://raw.githubusercontent.com/Anish-Sethi-12122/Anish-Sethi-12122/contribution-snake/github-contribution-grid-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anish-Sethi-12122/Anish-Sethi-12122/contribution-snake/github-contribution-grid-snake-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anish-Sethi-12122/Anish-Sethi-12122/contribution-snake/github-contribution-grid-snake.svg?v=2">
+  <img alt="Adaptive animated snake eating my GitHub contribution cells" src="https://raw.githubusercontent.com/Anish-Sethi-12122/Anish-Sethi-12122/contribution-snake/github-contribution-grid-snake.svg?v=2" width="100%">
 </picture>
 
 <sub>Fueled by commits, curiosity and questionable amounts of debugging.</sub>
+
+**Choose a route:** [Adaptive](https://github.com/Anish-Sethi-12122/Anish-Sethi-12122/blob/contribution-snake/routes.md#adaptive) · [Nearest First](https://github.com/Anish-Sethi-12122/Anish-Sethi-12122/blob/contribution-snake/routes.md#nearest-first) · [Optimized](https://github.com/Anish-Sethi-12122/Anish-Sethi-12122/blob/contribution-snake/routes.md#optimized) · [Sweep](https://github.com/Anish-Sethi-12122/Anish-Sethi-12122/blob/contribution-snake/routes.md#sweep) · [Daily Rotation](https://github.com/Anish-Sethi-12122/Anish-Sethi-12122/blob/contribution-snake/routes.md#daily-rotation)
+
+<sub>Adaptive compares actual movement and picks the shortest measured route. Explore the <a href="https://github.com/Anish-Sethi-12122/Anish-Sethi-12122/blob/contribution-snake/routes.md">Snake Lab</a> or <a href="https://github.com/Anish-Sethi-12122/Anish-Sethi-12122/blob/main/scripts/contribution_snake.py">read the algorithm</a>.</sub>
 
 <br><br>
 
